@@ -51,7 +51,16 @@ The remaining points are lost to files the platform loads on every WordCamp site
 | Reduce unused JavaScript (~140 KB) | WordCamp and Jetpack scripts | No |
 | Improve image delivery | Photos uploaded as JPEG | Yes: compress photos and upload WebP around 1600px wide |
 
-Earlier runs also flagged font display (~0.2 s) on the theme's built-in Manrope file. Since the switch to Inter, the site no longer downloads Manrope: on 2 December 2026 the home, Location and Call for Sponsors pages loaded only Anton and four Inter weights (400–700). The theme still declares Manrope in its `@font-face` rules, but browsers skip fonts no element uses. JetBrains Mono loads only on pages with code blocks. I haven't re-run PageSpeed since this change.
+### Fonts
+
+Earlier runs flagged font display (~0.2 s), first on the theme's Manrope file and then, after the switch to Inter, on Anton and on Inter loading from `fonts.gstatic.com`. I fixed both on 2 December 2026:
+
+- Every custom font (Anton, Inter, JetBrains Mono) is now a file on the site (`/2027/files/fonts/`), uploaded through the Font Library, so there's no second server to connect to.
+- Each font face has `font-display: swap` in Global Styles, so text shows straight away in a fallback font.
+
+The theme still declares Manrope and Fira Code, but browsers skip fonts no element uses. The home page now downloads only Anton and four Inter weights, all from the site. The next PageSpeed run had no font display warning and scored 97 on mobile (Largest Contentful Paint 2.3 s) and 99 on desktop.
+
+If you add a font later, install it from the Font Library (it uploads the files) and set its display to swap.
 
 Realistically, mobile tops out around 95–97 on this platform and desktop around 97–100.
 
