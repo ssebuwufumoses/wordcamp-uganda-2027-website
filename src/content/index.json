@@ -1,0 +1,227 @@
+[
+  {
+    "id": 908,
+    "type": "page",
+    "slug": "about",
+    "title": "About WordCamp Uganda",
+    "excerpt": "WordCamp Uganda 2027 is a community-organized WordPress conference in Kampala on 12–13 March 2027, part of a decade of WordCamps in Uganda.",
+    "file": "pages/about.html"
+  },
+  {
+    "id": 786,
+    "type": "page",
+    "slug": "arriving-by-air",
+    "title": "Arriving by air",
+    "parent": 12,
+    "excerpt": "Arriving at Entebbe International Airport for WordCamp Uganda 2027: getting to Kampala, SIM cards, money, ride-hailing and travel times.",
+    "file": "pages/arriving-by-air.html"
+  },
+  {
+    "id": 787,
+    "type": "page",
+    "slug": "arriving-by-road",
+    "title": "Arriving by road",
+    "parent": 12,
+    "excerpt": "Coming by road from Kenya, Rwanda, Tanzania, South Sudan or DRC? Border points, bus tips and arriving in Kampala for WordCamp Uganda 2027.",
+    "file": "pages/arriving-by-road.html"
+  },
+  {
+    "id": 741,
+    "type": "page",
+    "slug": "attendees",
+    "title": "Attendees",
+    "excerpt": "See who’s coming to WordCamp Uganda 2027 in Kampala: developers, designers, creators and businesses from Uganda and beyond.",
+    "file": "pages/attendees.html"
+  },
+  {
+    "id": 230,
+    "type": "page",
+    "slug": "blog",
+    "title": "Blog",
+    "excerpt": "The latest from WordCamp Uganda 2027: announcements, calls for speakers, sponsors and volunteers, and event updates.",
+    "note": "No block content: the page is rendered by its template"
+  },
+  {
+    "id": 21,
+    "type": "page",
+    "slug": "code-of-conduct",
+    "title": "Code of Conduct",
+    "excerpt": "WordCamp Uganda 2027 is a safe, welcoming event for everyone. Read our Code of Conduct and how to report a concern.",
+    "file": "pages/code-of-conduct.html"
+  },
+  {
+    "id": 18,
+    "type": "page",
+    "slug": "contact",
+    "title": "Contact",
+    "excerpt": "Questions about tickets, sponsorship, speaking or volunteering at WordCamp Uganda 2027? Get in touch with the organizing team.",
+    "file": "pages/contact.html"
+  },
+  {
+    "id": 795,
+    "type": "page",
+    "slug": "contributor-day",
+    "title": "Contributor Day",
+    "excerpt": "13 March 2027, Kampala: contribute to WordPress and build websites for Ugandan nonprofits at the do_action charity hackathon. No experience needed.",
+    "file": "pages/contributor-day.html"
+  },
+  {
+    "id": 911,
+    "type": "page",
+    "slug": "faq",
+    "title": "FAQ",
+    "excerpt": "Answers about WordCamp Uganda 2027 tickets, Contributor Day, visas, travel to Kampala, speaking, volunteering and sponsoring.",
+    "file": "pages/faq.html"
+  },
+  {
+    "id": 3,
+    "type": "page",
+    "slug": "feedback",
+    "title": "Leave Feedback",
+    "excerpt": "Attended WordCamp Uganda 2027? Leave feedback for speakers and sessions to help them grow and make the next WordCamp in Kampala even better.",
+    "file": "pages/feedback.html"
+  },
+  {
+    "id": 1994,
+    "type": "page",
+    "slug": "get-involved",
+    "title": "Get involved",
+    "excerpt": "Speak, sponsor, volunteer or partner with WordCamp Uganda 2027 in Kampala, 12–13 March 2027. See every open call and apply.",
+    "file": "pages/get-involved.html"
+  },
+  {
+    "id": 788,
+    "type": "page",
+    "slug": "health-safety",
+    "title": "Health &amp; safety",
+    "parent": 12,
+    "excerpt": "Yellow fever, malaria prevention, emergency numbers and safety tips for visitors to Kampala for WordCamp Uganda 2027.",
+    "file": "pages/health-safety.html"
+  },
+  {
+    "id": 227,
+    "type": "page",
+    "slug": "home",
+    "title": "WordCamp Uganda 2027 – WordPress Conference in Kampala",
+    "note": "No block content: the page is rendered by its template"
+  },
+  {
+    "id": 1394,
+    "type": "page",
+    "slug": "kampala",
+    "title": "Discover Kampala",
+    "excerpt": "Plan your trip to Kampala for WordCamp Uganda 2027: getting there from Entebbe, where to eat, local culture, hospitality and the Imperial Royale Hotel venue.",
+    "file": "pages/kampala.html"
+  },
+  {
+    "id": 12,
+    "type": "page",
+    "slug": "location",
+    "title": "Venue &amp; Travel",
+    "excerpt": "Plan your trip to WordCamp Uganda 2027 in Kampala: venue updates, visas, flights to Entebbe, buses, hotels and health tips for 12–13 March 2027.",
+    "file": "pages/location.html"
+  },
+  {
+    "id": 19,
+    "type": "page",
+    "slug": "offline",
+    "title": "Offline",
+    "excerpt": "You appear to be offline. WordCamp Uganda 2027 takes place 12–13 March 2027 at the Imperial Royale Hotel, Kampala.",
+    "file": "pages/offline.html"
+  },
+  {
+    "id": 13,
+    "type": "page",
+    "slug": "organizers",
+    "title": "Organizers",
+    "template": "page-no-title",
+    "excerpt": "Meet the volunteer team organizing WordCamp Uganda 2027 in Kampala, a celebration of a decade of WordPress community in Uganda.",
+    "file": "pages/organizers.html"
+  },
+  {
+    "id": 8,
+    "type": "page",
+    "slug": "schedule",
+    "title": "Schedule",
+    "excerpt": "WordCamp Uganda 2027 schedule: talks, workshops and panels on 12 March, plus Contributor Day on 13 March at the Imperial Royale Hotel, Kampala.",
+    "file": "pages/schedule.html"
+  },
+  {
+    "id": 10,
+    "type": "page",
+    "slug": "sessions",
+    "title": "Sessions",
+    "excerpt": "Browse WordCamp Uganda 2027 sessions: WordPress, development, design, business and community talks and workshops. 12 March 2027 in Kampala.",
+    "file": "pages/sessions.html"
+  },
+  {
+    "id": 11,
+    "type": "page",
+    "slug": "sponsors",
+    "title": "Sponsors",
+    "excerpt": "Meet the companies partnering with WordCamp Uganda 2027 to grow Uganda’s WordPress and tech community, and find out how to sponsor.",
+    "file": "pages/sponsors.html"
+  },
+  {
+    "id": 14,
+    "type": "page",
+    "slug": "tickets",
+    "title": "Tickets",
+    "excerpt": "Get your ticket to WordCamp Uganda 2027, Uganda’s WordPress and open-source tech conference in Kampala on 12–13 March 2027.",
+    "file": "pages/tickets.html"
+  },
+  {
+    "id": 780,
+    "type": "page",
+    "slug": "visa",
+    "title": "Visas &amp; entry",
+    "parent": 12,
+    "excerpt": "How to get a Uganda e-visa for WordCamp Uganda 2027: who needs one, documents, fees, processing times and the East Africa Tourist Visa.",
+    "file": "pages/visa.html"
+  },
+  {
+    "id": 785,
+    "type": "page",
+    "slug": "visa-letter",
+    "title": "Visa invitation letter",
+    "parent": 12,
+    "excerpt": "Registered attendees and confirmed speakers can request a free visa invitation letter for WordCamp Uganda 2027 in Kampala. Here’s how.",
+    "file": "pages/visa-letter.html"
+  },
+  {
+    "id": 919,
+    "type": "post",
+    "slug": "call-for-media-partners",
+    "title": "Call for Media Partners",
+    "template": "single-landing",
+    "excerpt": "Media outlets, broadcasters, podcasters and creators: partner with WordCamp Uganda 2027 in Kampala and tell the story of Uganda’s web with us.",
+    "file": "posts/call-for-media-partners.html"
+  },
+  {
+    "id": 717,
+    "type": "post",
+    "slug": "call-for-speakers",
+    "title": "Call for Speakers",
+    "template": "single-landing",
+    "excerpt": "Share your WordPress, web and tech story at WordCamp Uganda 2027 in Kampala, 12 March 2027. First-time speakers welcome. Apply to speak.",
+    "file": "posts/call-for-speakers.html"
+  },
+  {
+    "id": 667,
+    "type": "post",
+    "slug": "call-for-sponsors",
+    "title": "Call for Sponsors",
+    "template": "single-landing",
+    "excerpt": "Partner with WordCamp Uganda 2027 in Kampala and reach Uganda’s developers, designers and digital businesses. See packages and apply.",
+    "file": "posts/call-for-sponsors.html"
+  },
+  {
+    "id": 737,
+    "type": "post",
+    "slug": "call-for-volunteers",
+    "title": "Call for Volunteers",
+    "template": "single-landing",
+    "excerpt": "Help run WordCamp Uganda 2027 in Kampala on 12–13 March 2027. Join the volunteer crew and meet Uganda’s WordPress community.",
+    "file": "posts/call-for-volunteers.html"
+  }
+]
