@@ -9,7 +9,7 @@ The menu follows the order a visitor's questions come in: what is it, how do I g
 | About | `/about/` | About WordCamp Uganda, Organizers, FAQ, Contact, Code of Conduct |
 | Attend | `/tickets/` | Tickets, Attendees |
 | Contributor Day | `/contributor-day/` | (top level, it's a separate day with its own audience) |
-| Travel | `/location/` | Venue & Travel, Discover Kampala, Visas & entry, Invitation letter, Arriving by air, Arriving by road, Health & safety |
+| Travel | `/venue/` | Venue & Travel, Discover Kampala, Visas & entry, Invitation letter, Arriving by air, Arriving by road, Health & safety |
 | Open calls | `/get-involved/` | Call for Speakers, Sponsors, Volunteers, Media Partners |
 | Sponsors | `/sponsors/` | |
 | News | `/blog/` | |
@@ -39,20 +39,21 @@ The footer only lists the pages people look for at the end of a page. Everything
 | Tickets | `/tickets/` | CampTix, see [tickets.md](tickets.md) |
 | Attendees | `/attendees/` | CampTix attendee list |
 | Contributor Day | `/contributor-day/` | |
-| Venue & Travel | `/location/` | Parent of the travel guides |
-| ↳ Visas & entry | `/location/visa/` | |
-| ↳ Visa invitation letter | `/location/visa-letter/` | |
-| ↳ Arriving by air | `/location/arriving-by-air/` | |
-| ↳ Arriving by road | `/location/arriving-by-road/` | |
-| ↳ Health & safety | `/location/health-safety/` | |
+| Venue & Travel | `/venue/` | Parent of the travel guides. Was `/location/` until December 2026 |
+| ↳ Visas & entry | `/venue/visa/` | |
+| ↳ Visa invitation letter | `/venue/visa-letter/` | |
+| ↳ Arriving by air | `/venue/arriving-by-air/` | |
+| ↳ Arriving by road | `/venue/arriving-by-road/` | |
+| ↳ Health & safety | `/venue/health-safety/` | |
 | Discover Kampala | `/kampala/` | |
 | Get involved | `/get-involved/` | Hub linking to the four open calls |
+| Roadmap | `/roadmap/` | Public key dates. Not in the menu. A dash (—) in the table means the date isn't set yet. Internal organizer tasks stay off this page |
 | Sponsors | `/sponsors/` | WordCamp Sponsors block |
-| Schedule | `/schedule/` | Platform page |
-| Sessions | `/sessions/` | Platform page |
+| Schedule | `/schedule/` | Platform page, `page-padded` template |
+| Sessions | `/sessions/` | Platform page, `page-padded` template |
 | Blog | `/blog/` | Posts page (Blog Home template) |
-| Leave Feedback | `/feedback/` | Platform page |
-| Offline | `/offline/` | Platform page shown when a visitor has no connection |
+| Leave Feedback | `/feedback/` | Platform page, `page-padded` template |
+| Offline | `/offline/` | Platform page shown when a visitor has no connection, `page-padded` template |
 
 ## Posts
 
@@ -68,9 +69,10 @@ The four open calls are posts using the **Post — Full-width landing** template
 | Template | File | Used for |
 | --- | --- | --- |
 | Front Page | `front-page.html` | Home page. Only places the header, the two home template parts and the footer |
-| Pages | `page.html` | Default page, with page hero and the pattern artwork band |
-| Single Posts | `single.html` | News posts |
-| Post — Full-width landing | `single-landing.html` | Open calls |
+| Pages | `page.html` | Default page, with page hero and the pattern artwork band. No padding around the content, so blocks control their own spacing |
+| Page — Padded | `page-padded.html` | Platform pages (Schedule, Sessions, Leave Feedback, Offline) whose generated content needs padding |
+| Single Posts | `single.html` | News posts, with share buttons |
+| Post — Full-width landing | `single-landing.html` | Open calls, with share buttons |
 | Blog Home | `home.html` | `/blog/` |
 | All Archives | `archive.html` | Categories, dates |
 | Organizer team | `taxonomy-wcb_organizer_team.html` | Organiser team archives |
@@ -82,7 +84,7 @@ The four open calls are posts using the **Post — Full-width landing** template
 
 | Part | File | What it holds |
 | --- | --- | --- |
-| Header | `header.html` | Utility bar, logo, menu, search and ticket button |
+| Header | `header.html` | Utility bar (event dates and venue), logo, menu, search and ticket button |
 | Footer | `footer.html` | Footer columns and bottom bar |
 | Home – Hero | `home-hero.html` | The home page hero |
 | Home – Sections | `home-sections.html` | Every home page section after the hero |
@@ -101,3 +103,7 @@ In order: Hero (Home – Hero part) → Pattern edge → Voices → The two days
 | --- | --- |
 | Meetup communities route | Home – Sections template part |
 | Organizers dynamic grid | Organizers page, Single Organizer template |
+
+## Share buttons
+
+Posts get share buttons from the Jetpack **Sharing Buttons** block, placed in the Single Posts and Post — Full-width landing templates: WhatsApp, Facebook, X, LinkedIn and Share. Pages have none. The older Jetpack sharing feature is switched off so the buttons don't appear twice. The brand colours are set in `custom.css` because the block's "official" style doesn't use them; each colour pair passes WCAG contrast.
