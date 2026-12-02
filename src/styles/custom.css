@@ -157,7 +157,7 @@ body.single-wcb_organizer .wcu-org-cta{display:none}
 
 .contact-form .grunion-field-wrap:not([class*="width-"]){width:100%}
 
-.contact-form input.grunion-field,.contact-form textarea.grunion-field{width:100%;max-width:100%;box-sizing:border-box;padding:14px 16px;border:1.5px solid var(--wp--preset--color--line-light);border-radius:10px;background:var(--wp--preset--color--white);font:inherit}
+.contact-form input.grunion-field,.contact-form textarea.grunion-field{width:100%;max-width:100%;box-sizing:border-box;padding:14px 16px;border:1.5px solid var(--wp--preset--color--faint);border-radius:10px;background:var(--wp--preset--color--white);font:inherit}
 
 .contact-form textarea.grunion-field{min-height:180px}
 
@@ -250,7 +250,7 @@ body.single-wcb_organizer .wcu-org-cta{display:none}
 
 .wcu-faq summary::after{transition:none}}
 
-.contact-form .contact-form__select-wrapper{width:100%;border:1.5px solid var(--wp--preset--color--line-light);border-radius:10px;background:var(--wp--preset--color--white);overflow:hidden}
+.contact-form .contact-form__select-wrapper{width:100%;border:1.5px solid var(--wp--preset--color--faint);border-radius:10px;background:var(--wp--preset--color--white);overflow:hidden}
 
 .contact-form .contact-form__select-wrapper select{width:100%;padding:14px 16px;border:0;background:transparent;font:inherit}
 
@@ -316,13 +316,13 @@ body.single-wcb_organizer .wcu-org-cta{display:none}
 .wcu-tier2,.wcu-tier-mini{transition:none}}
 
 /* Add-on cards */
-.wcu-addon{display:grid;grid-template-columns:1fr auto;column-gap:28px;align-items:center;border:1px solid var(--wp--preset--color--line-light);transition:border-color .25s ease,transform .3s ease}
+.wcu-addon{display:grid;grid-template-columns:minmax(0,1fr);column-gap:28px;align-items:start;border:1px solid var(--wp--preset--color--line-light);transition:border-color .25s ease,transform .3s ease}
 
 .wcu-addon:hover,.wcu-addon:focus-within{border-color:var(--wp--preset--color--ink)}
 
 .wcu-addon > *{grid-column:1}
 
-.wcu-addon > .wcu-addon-btn{grid-column:2;grid-row:1 / span 4;margin:0}
+.wcu-addon > .wcu-addon-btn{grid-column:1;grid-row:auto;margin:12px 0 0}
 
 @media (max-width:600px){
 
@@ -346,7 +346,7 @@ body.single-wcb_organizer .wcu-org-cta{display:none}
 
 .wcu-compare th,.wcu-compare td{padding:14px 16px;border:0;border-bottom:1px solid var(--wp--preset--color--line-light);text-align:center}
 
-.wcu-compare tbody th{text-align:left;font-weight:800}
+.wcu-compare tbody th{text-align:left;font-weight:600}
 
 .wcu-compare thead th{background:var(--wp--preset--color--ink);color:var(--wp--preset--color--white);font-size:var(--wp--preset--font-size--small);font-weight:800;letter-spacing:1px;text-transform:uppercase}
 
@@ -354,7 +354,7 @@ body.single-wcb_organizer .wcu-org-cta{display:none}
 
 .wcu-compare thead th:last-child{border-radius:0 12px 12px 0}
 
-.wcu-compare tbody td:nth-child(2){background:#FCDD0026;font-weight:800}
+.wcu-compare:not(.wcu-roadmap) tbody td:nth-child(2){background:#FCDD0026;font-weight:600}
 
 .wcu-see-all a{text-decoration:none;border-bottom:2px solid var(--wp--preset--color--ink)}
 
@@ -473,10 +473,10 @@ body.single-wcb_organizer .wcu-org-cta{display:none}
 body .contact-form .jetpack-field__input-phone-wrapper.phone input.jetpack-field__input-element.jetpack-field__input-element{min-width:0}
 
 /* Jetpack form tokens: match our field style */
-.contact-form{--jetpack--contact-form--border-radius:10px;--jetpack--contact-form--border-size:1.5px;--jetpack--contact-form--border-color:var(--wp--preset--color--line-light);--jetpack--contact-form--input-background:var(--wp--preset--color--white);--jetpack--contact-form--input-padding:14px 16px}
+.contact-form{--jetpack--contact-form--border-radius:10px;--jetpack--contact-form--border-size:1.5px;--jetpack--contact-form--border-color:var(--wp--preset--color--faint);--jetpack--contact-form--input-background:var(--wp--preset--color--white);--jetpack--contact-form--input-padding:14px 16px}
 
 /* Jetpack legacy-rendered fields */
-body .contact-form .grunion-field-phone-wrap .jetpack-field__input-phone-wrapper{align-items:center;border:1.5px solid var(--wp--preset--color--line-light);border-radius:10px;background:var(--wp--preset--color--white);overflow:hidden}
+body .contact-form .grunion-field-phone-wrap .jetpack-field__input-phone-wrapper{align-items:center;border:1.5px solid var(--wp--preset--color--faint);border-radius:10px;background:var(--wp--preset--color--white);overflow:hidden}
 
 body .contact-form .grunion-field-phone-wrap .jetpack-field__input-phone-wrapper:focus-within{outline:2px solid var(--wp--preset--color--ink);outline-offset:2px}
 
@@ -501,7 +501,7 @@ body .contact-form .grunion-field-phone-wrap .jetpack-field__input-prefix{paddin
 
 .contact-form ::placeholder{color:var(--wp--preset--color--muted-dark);opacity:1}
 
-.contact-form .grunion-checkbox-multiple-options label{padding:10px 16px;border:1.5px solid var(--wp--preset--color--line-light);border-radius:100px;background:var(--wp--preset--color--white);font-weight:600;transition:border-color .2s ease,background .2s ease}
+.contact-form .grunion-checkbox-multiple-options label{padding:10px 16px;border:1.5px solid var(--wp--preset--color--faint);border-radius:100px;background:var(--wp--preset--color--white);font-weight:600;transition:border-color .2s ease,background .2s ease}
 
 .contact-form .grunion-checkbox-multiple-options label:hover{border-color:var(--wp--preset--color--ink)}
 
@@ -2552,3 +2552,22 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 .wcu-badge::after{top:13px;margin-top:0}}
 
 /* end tiny screens */
+
+
+/* Single checkboxes (agreements): box sits beside its text */
+.contact-form .contact-form__checkbox-wrap{display:flex;align-items:flex-start;gap:12px}
+
+.contact-form .contact-form__checkbox-wrap > input[type="checkbox"]{flex:none;width:20px;height:20px;margin:2px 0 0}
+
+.contact-form .contact-form__checkbox-wrap > .grunion-field-label{margin:0}
+
+/* Share buttons: brand colours. The Sharing Buttons block has no per-network colour setting. */
+.jetpack-sharing-button__button.share-whatsapp{background:#25D366;color:#0A0B0D}
+
+.jetpack-sharing-button__button.share-facebook{background:#0866FF;color:#FFF}
+
+.jetpack-sharing-button__button.share-x{background:#000;color:#FFF}
+
+.jetpack-sharing-button__button.share-linkedin{background:#0A66C2;color:#FFF}
+
+.jetpack-sharing-button__button.share-share{background:var(--wp--preset--color--ink);color:#FFF}

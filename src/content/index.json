@@ -78,6 +78,7 @@
     "type": "page",
     "slug": "feedback",
     "title": "Leave Feedback",
+    "template": "page-padded",
     "excerpt": "Attended WordCamp Uganda 2027? Leave feedback for speakers and sessions to help them grow and make the next WordCamp in Kampala even better.",
     "file": "pages/feedback.html"
   },
@@ -114,18 +115,11 @@
     "file": "pages/kampala.html"
   },
   {
-    "id": 12,
-    "type": "page",
-    "slug": "location",
-    "title": "Venue &amp; Travel",
-    "excerpt": "Plan your trip to WordCamp Uganda 2027 in Kampala: venue updates, visas, flights to Entebbe, buses, hotels and health tips for 12–13 March 2027.",
-    "file": "pages/location.html"
-  },
-  {
     "id": 19,
     "type": "page",
     "slug": "offline",
     "title": "Offline",
+    "template": "page-padded",
     "excerpt": "You appear to be offline. WordCamp Uganda 2027 takes place 12–13 March 2027 at the Imperial Royale Hotel, Kampala.",
     "file": "pages/offline.html"
   },
@@ -139,10 +133,19 @@
     "file": "pages/organizers.html"
   },
   {
+    "id": 2517,
+    "type": "page",
+    "slug": "roadmap",
+    "title": "Roadmap",
+    "excerpt": "Key dates for WordCamp Uganda 2027: calls for speakers, sponsors, volunteers and media partners, announcements, tickets and the event days.",
+    "file": "pages/roadmap.html"
+  },
+  {
     "id": 8,
     "type": "page",
     "slug": "schedule",
     "title": "Schedule",
+    "template": "page-padded",
     "excerpt": "WordCamp Uganda 2027 schedule: talks, workshops and panels on 12 March, plus Contributor Day on 13 March at the Imperial Royale Hotel, Kampala.",
     "file": "pages/schedule.html"
   },
@@ -151,6 +154,7 @@
     "type": "page",
     "slug": "sessions",
     "title": "Sessions",
+    "template": "page-padded",
     "excerpt": "Browse WordCamp Uganda 2027 sessions: WordPress, development, design, business and community talks and workshops. 12 March 2027 in Kampala.",
     "file": "pages/sessions.html"
   },
@@ -169,6 +173,14 @@
     "title": "Tickets",
     "excerpt": "Get your ticket to WordCamp Uganda 2027, Uganda’s WordPress and open-source tech conference in Kampala on 12–13 March 2027.",
     "file": "pages/tickets.html"
+  },
+  {
+    "id": 12,
+    "type": "page",
+    "slug": "venue",
+    "title": "Venue &amp; Travel",
+    "excerpt": "Plan your trip to WordCamp Uganda 2027 in Kampala: venue updates, visas, flights to Entebbe, buses, hotels and health tips for 12–13 March 2027.",
+    "file": "pages/venue.html"
   },
   {
     "id": 780,
