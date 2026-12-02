@@ -279,6 +279,26 @@ body.single-wcb_organizer .wcu-org-cta{display:none}
 
 .wcu-badge{padding:6px 12px;border-radius:100px}
 
+/* Pill label, e.g. "Top package" on the featured sponsor package */
+.wcu-pill{padding:6px 12px;border-radius:100px}
+
+/* Featured package: the pill hangs from the card's top edge so all package titles line up */
+.wcu-tier2{position:relative}
+
+.wcu-tier2-body > .wcu-pill{position:absolute;top:0;left:50%;width:max-content;max-width:calc(100% - 32px);margin:0;padding:5px 16px;border-radius:0 0 12px 12px;text-align:center;transform:translateX(-50%)}
+
+/* Two-column package grid (tablet): centre the odd last card instead of leaving a gap */
+@container (min-width:540px) and (max-width:819px){
+
+.wcu-tier-grid2 > :last-child:nth-child(odd){grid-column:1 / -1;justify-self:center;width:calc(50% - 10px)}
+}
+
+/* Very narrow package cards: the pill goes back into the flow above the label row */
+@container (max-width:259px){
+
+.wcu-tier2-body > .wcu-pill{position:static;align-self:flex-start;width:auto;max-width:none;border-radius:100px;transform:none}
+}
+
 .wcu-price .wcu-cur{font-size:.45em;letter-spacing:1px;vertical-align:.9em;margin-right:2px}
 
 .wcu-tier-mini{transition:border-color .25s ease,transform .3s ease}

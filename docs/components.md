@@ -39,7 +39,7 @@ To find a component's CSS, search `custom.css` for its class name or its section
 | Contributor Day teams | `wcu-team` | Table-shaped cards with an icon badge beside the team name |
 | Roles, topics, formats | `wcu-role`, `wcu-topic`, `wcu-format` | Contributor Day roles, volunteer areas, talk topics and talk formats, each with an icon badge |
 | Add-ons | `wcu-addon` | Sponsor add-ons with an icon badge beside the title |
-| Sponsorship packages | (section "Sponsorship packages v2", "Compare table") | Package cards with a ticket tear-line, add-on cards and a comparison table that scrolls sideways on phones |
+| Sponsorship packages | (section "Sponsorship packages v2", "Compare table") | Package cards with a ticket tear-line, add-on cards and a comparison table that scrolls sideways on phones. The top card's "★ Top package" label (`wcu-pill`) hangs from the card's top edge, so every card starts with the same "Package · slots" row and the titles line up. On cards narrower than 260px it drops back into the flow. With two columns (tablet), the odd last card is centred |
 | Sponsors page | `wcu-sponsor-grid` | WordCamp Sponsors block shown as an open logo wall that matches the home page |
 | Organizers | `wcu-team-section`, `wcu-org-*` | Team grid. The + on each tile opens a centred profile card made with `details`/`summary` (no JavaScript), see below |
 | Single organizer | `wcu-pass`, `wcu-pass-stage` | Profile shown as an event pass |
