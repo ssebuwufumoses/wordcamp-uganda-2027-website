@@ -17,6 +17,7 @@ I built the site on the official WordCamp.org platform with the WordPress block 
 | [`src/navigation/`](src/navigation/) | Main menu (Navigation block) |
 | [`src/styles/global-styles.json`](src/styles/global-styles.json) | Global Styles: palette, fonts, element and block styles |
 | [`src/styles/custom.css`](src/styles/custom.css) | Additional CSS from Global Styles, labelled by section |
+| [`src/content/`](src/content/) | Block markup of every published page and post, with an index of titles, slugs and templates. Public content only (see [its README](src/content/README.md)) |
 | [`package.json`](package.json), [`.stylelintrc.json`](.stylelintrc.json) | CSS checks with the official WordPress stylelint config (`npm run lint:css`) |
 | [`.github/`](.github/) | Security policy, pull request template, and the CSS check that runs on every pull request |
 
