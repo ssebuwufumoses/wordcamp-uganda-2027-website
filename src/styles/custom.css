@@ -1505,7 +1505,7 @@ a.wcu-yr:hover,a.wcu-yr:focus-visible{background:var(--wp--preset--color--ink);b
 .wcu-stamp{transition:none}}
 
 /* Uniquely Uganda: mosaic — photo tile (decorative image, text over dark gradient for contrast) */
-.wcu-uniq-photo{background-image:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.7) 50%,rgba(10,11,13,.88) 100%),url(https://uganda.wordcamp.org/2027/files/2026/11/uganda-airlines-crj900-entebbe-1024x683.jpg);background-size:cover;background-position: 82% 60%}
+.wcu-uniq-photo{background-image:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.7) 50%,rgba(10,11,13,.88) 100%),url(https://uganda.wordcamp.org/2027/files/2026/12/uganda-airlines-crj900-entebbe-tile.webp);background-size:cover;background-position: 82% 60%}
 
 @media (max-width:420px){
 
@@ -1628,7 +1628,7 @@ a.wcu-yr:hover,a.wcu-yr:focus-visible{background:var(--wp--preset--color--ink);b
 
 @media (max-width:781px){
 
-.wcu-uniq-photo{background-image:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.7) 50%,rgba(10,11,13,.88) 100%),url(https://uganda.wordcamp.org/2027/files/2026/11/uganda-airlines-crj900-entebbe-1024x683.jpg)}}
+.wcu-uniq-photo{background-image:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.7) 50%,rgba(10,11,13,.88) 100%),url(https://uganda.wordcamp.org/2027/files/2026/12/uganda-airlines-crj900-entebbe-tile.webp)}}
 
 /* Check bullets v3: one crisp CSS-drawn check, centred on the first text line */
 :is(.wcu-check-list,.wcu-tier-checks){list-style:none;padding-left:0}
@@ -1655,17 +1655,17 @@ ul.wp-block-list:not([class*="wcu-"]) > li::marker{color:var(--wp--preset--color
 .has-ink-background-color ul.wp-block-list:not([class*="wcu-"]) > li::marker{color:var(--wp--preset--color--accent)}
 
 /* Uniquely Uganda: extra photo tiles */
-.wcu-uniq-photo.is-weather{background-image:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.7) 50%,rgba(10,11,13,.88) 100%),url(https://uganda.wordcamp.org/2027/files/2026/11/rainbow-murchison-falls-uganda-1024x576.jpg);background-position: center 40%}
+.wcu-uniq-photo.is-weather{background-image:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.7) 50%,rgba(10,11,13,.88) 100%),url(https://uganda.wordcamp.org/2027/files/2026/12/rainbow-murchison-falls-uganda-tile.webp);background-position: center 40%}
 
 @media (max-width:781px){
 
-.wcu-uniq-photo.is-weather{background-image:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.7) 50%,rgba(10,11,13,.88) 100%),url(https://uganda.wordcamp.org/2027/files/2026/11/rainbow-murchison-falls-uganda-1024x576.jpg)}}
+.wcu-uniq-photo.is-weather{background-image:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.7) 50%,rgba(10,11,13,.88) 100%),url(https://uganda.wordcamp.org/2027/files/2026/12/rainbow-murchison-falls-uganda-tile.webp)}}
 
-.wcu-uniq-photo.is-visa{background-image:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.7) 50%,rgba(10,11,13,.88) 100%),url(https://uganda.wordcamp.org/2027/files/2026/11/passports-on-table-1024x683.jpg);background-position:center}
+.wcu-uniq-photo.is-visa{background-image:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.7) 50%,rgba(10,11,13,.88) 100%),url(https://uganda.wordcamp.org/2027/files/2026/12/passports-on-table-tile.webp);background-position:center}
 
 @media (max-width:781px){
 
-.wcu-uniq-photo.is-visa{background-image:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.7) 50%,rgba(10,11,13,.88) 100%),url(https://uganda.wordcamp.org/2027/files/2026/11/passports-on-table-1024x683.jpg)}}
+.wcu-uniq-photo.is-visa{background-image:linear-gradient(180deg,rgba(10,11,13,.55) 0%,rgba(10,11,13,.7) 50%,rgba(10,11,13,.88) 100%),url(https://uganda.wordcamp.org/2027/files/2026/12/passports-on-table-tile.webp)}}
 
 /* Organizers dynamic grid (Query Loop in synced pattern 606) */
 .wcu-org-loop .wcu-org-tile-q img{aspect-ratio:1;border-radius:14px}

@@ -30,6 +30,8 @@ The hero photo is a WebP (`wordcamp-kampala-2026-hero.webp`) instead of a JPEG. 
 
 Every photo on the home page was compared with a high-quality WebP (quality 85). Together they'd shrink only from about 830 KB to 686 KB, because they were already well compressed. That's not worth re-uploading and re-linking about 20 images, and bigger savings would mean lowering quality. New photos should be uploaded as WebP, about 1600px wide.
 
+The exception is the three "Uniquely Uganda" photo tiles (Visa, Getting there, Weather). Their photos are CSS backgrounds, so Jetpack doesn't resize or convert them, and PageSpeed flagged the passports photo (159 KB). On 2 December 2026 I made WebP versions (quality 86) from the full-size originals, sized for the tiles on a 2× screen: 800px wide for Visa and Weather, 1000px for Getting there, which is zoomed to 150% height. Together they went from 310 KB to 196 KB. They're the `*-tile.webp` files in `2026/12`.
+
 ### 4. Jetpack image delivery on, static files off
 
 Jetpack → Performance & speed has two switches. Tested on 28 November 2026:
