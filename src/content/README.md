@@ -27,4 +27,4 @@ Only content that is already public on the site goes in this folder. These stay 
 3. Before committing, search the changed files for e-mail addresses, phone numbers, `wp-admin`, `preview=`, `nonce` and anything that looks like a key or token. Keep only what the public page already shows, such as the official report@wordcamp.org address on the Code of Conduct.
 4. Delete the export files from your computer when you're done: they contain the authors' e-mail addresses.
 
-Last export: 2 December 2026, 27 items (23 pages, 4 posts).
+Last export: 2 December 2026, 28 items (24 pages, 4 posts).
