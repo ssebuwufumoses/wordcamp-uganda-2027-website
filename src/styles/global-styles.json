@@ -118,10 +118,13 @@
             "fontFamily": "Anton, Impact, \"Arial Narrow Bold\", sans-serif",
             "fontFace": [
               {
-                "src": "https://uganda.wordcamp.org/2027/files/fonts/1Ptgg87LROyAm0Kx8i4gS7lu.woff2",
+                "src": [
+                  "https://uganda.wordcamp.org/2027/files/fonts/1Ptgg87LROyAm0Kx8i4gS7lu.woff2"
+                ],
                 "fontWeight": "400",
                 "fontStyle": "normal",
-                "fontFamily": "Anton"
+                "fontFamily": "Anton",
+                "fontDisplay": "swap"
               }
             ]
           },
@@ -135,32 +138,36 @@
                 "fontStyle": "normal",
                 "fontWeight": "400",
                 "src": [
-                  "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZ1rib2Bg-4.woff2"
-                ]
+                  "https://uganda.wordcamp.org/2027/files/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZ1rib2Bg-4.woff2"
+                ],
+                "fontDisplay": "swap"
               },
               {
                 "fontFamily": "Inter",
                 "fontStyle": "normal",
                 "fontWeight": "500",
                 "src": [
-                  "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZ1rib2Bg-4.woff2"
-                ]
+                  "https://uganda.wordcamp.org/2027/files/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZ1rib2Bg-4.woff2"
+                ],
+                "fontDisplay": "swap"
               },
               {
                 "fontFamily": "Inter",
                 "fontStyle": "normal",
                 "fontWeight": "600",
                 "src": [
-                  "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZ1rib2Bg-4.woff2"
-                ]
+                  "https://uganda.wordcamp.org/2027/files/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZ1rib2Bg-4.woff2"
+                ],
+                "fontDisplay": "swap"
               },
               {
                 "fontFamily": "Inter",
                 "fontStyle": "normal",
                 "fontWeight": "700",
                 "src": [
-                  "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZ1rib2Bg-4.woff2"
-                ]
+                  "https://uganda.wordcamp.org/2027/files/fonts/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZ1rib2Bg-4.woff2"
+                ],
+                "fontDisplay": "swap"
               }
             ]
           },
@@ -174,16 +181,18 @@
                 "fontStyle": "normal",
                 "fontWeight": "400",
                 "src": [
-                  "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKxjOFmUsaaDhw.woff2"
-                ]
+                  "https://uganda.wordcamp.org/2027/files/fonts/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKxjOFmUsaaDhw.woff2"
+                ],
+                "fontDisplay": "swap"
               },
               {
                 "fontFamily": "JetBrains Mono",
                 "fontStyle": "normal",
                 "fontWeight": "500",
                 "src": [
-                  "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8-qxjOFmUsaaDhw.woff2"
-                ]
+                  "https://uganda.wordcamp.org/2027/files/fonts/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8-qxjOFmUsaaDhw.woff2"
+                ],
+                "fontDisplay": "swap"
               }
             ]
           }

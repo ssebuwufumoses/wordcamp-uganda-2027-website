@@ -30,6 +30,8 @@ The hero photo is a WebP (`wordcamp-kampala-2026-hero.webp`) instead of a JPEG. 
 
 Every photo on the home page was compared with a high-quality WebP (quality 85). Together they'd shrink only from about 830 KB to 686 KB, because they were already well compressed. That's not worth re-uploading and re-linking about 20 images, and bigger savings would mean lowering quality. New photos should be uploaded as WebP, about 1600px wide.
 
+The exception is the three "Uniquely Uganda" photo tiles (Visa, Getting there, Weather). Their photos are CSS backgrounds, so Jetpack doesn't resize or convert them, and PageSpeed flagged the passports photo (159 KB). On 2 December 2026 I made WebP versions (quality 86) from the full-size originals, sized for the tiles on a 2× screen: 800px wide for Visa and Weather, 1000px for Getting there, which is zoomed to 150% height. Together they went from 310 KB to 196 KB. They're the `*-tile.webp` files in `2026/12`.
+
 ### 4. Jetpack image delivery on, static files off
 
 Jetpack → Performance & speed has two switches. Tested on 28 November 2026:
@@ -51,7 +53,16 @@ The remaining points are lost to files the platform loads on every WordCamp site
 | Reduce unused JavaScript (~140 KB) | WordCamp and Jetpack scripts | No |
 | Improve image delivery | Photos uploaded as JPEG | Yes: compress photos and upload WebP around 1600px wide |
 
-Earlier runs also flagged font display (~0.2 s) on the theme's built-in Manrope file. Since the switch to Inter, the site no longer downloads Manrope: on 2 December 2026 the home, Location and Call for Sponsors pages loaded only Anton and four Inter weights (400–700). The theme still declares Manrope in its `@font-face` rules, but browsers skip fonts no element uses. JetBrains Mono loads only on pages with code blocks. I haven't re-run PageSpeed since this change.
+### Fonts
+
+Earlier runs flagged font display (~0.2 s), first on the theme's Manrope file and then, after the switch to Inter, on Anton and on Inter loading from `fonts.gstatic.com`. I fixed both on 2 December 2026:
+
+- Every custom font (Anton, Inter, JetBrains Mono) is now a file on the site (`/2027/files/fonts/`), uploaded through the Font Library, so there's no second server to connect to.
+- Each font face has `font-display: swap` in Global Styles, so text shows straight away in a fallback font.
+
+The theme still declares Manrope and Fira Code, but browsers skip fonts no element uses. The home page now downloads only Anton and four Inter weights, all from the site. The next PageSpeed run had no font display warning and scored 97 on mobile (Largest Contentful Paint 2.3 s) and 99 on desktop.
+
+If you add a font later, install it from the Font Library (it uploads the files) and set its display to swap.
 
 Realistically, mobile tops out around 95–97 on this platform and desktop around 97–100.
 

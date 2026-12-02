@@ -9,7 +9,7 @@ WordCamp sites run on the shared WordCamp.org network. Organisers get a site, no
 | No plugin installs | Only platform-provided plugins: CampTix, Jetpack, WordCamp blocks and a few others |
 | No custom JavaScript | Interactive things (menus, drawers, search) use core blocks or CSS-only techniques such as `details`/`summary` and `:target` |
 | No theme files | No `functions.php`, no `theme.json` edits, no child theme. Twenty Twenty-Five is customised in the Site Editor only |
-| No custom fonts upload through the theme | Anton is registered as a custom font in Global Styles and served from the site's media files. Inter and JetBrains Mono come from the Font Library's Google Fonts collection |
+| No custom fonts upload through the theme | Anton is registered as a custom font in Global Styles and served from the site's media files. Inter and JetBrains Mono were installed from the Font Library's Google Fonts collection, and their files are uploaded to the site too, so no font loads from Google's servers |
 | No custom icons in the Icon block | The core Icon block only offers the 89 core WordPress icons. Registering more needs a plugin or theme, so card icons are drawn in CSS instead (see [components.md](components.md#icons)) |
 | Jetpack Search is not active | It needs a paid plan, so site search uses the core Search block and the `search` template (no live results) |
 
