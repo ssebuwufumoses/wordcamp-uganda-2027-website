@@ -29,15 +29,25 @@ Rules of thumb:
 
 ## Typography
 
-| Role | Font | Where it's set |
-| --- | --- | --- |
-| Headings H1, H2 | **Anton** (custom font, weight 400) | Global Styles → Typography → Elements |
-| Main menu | Anton | Block settings: Navigation block in the header template part |
-| Body text | **Manrope** (theme font, variable 200–800) | Theme default |
-| Buttons | Manrope | Global Styles → Blocks → Button |
-| Code | Fira Code (theme font) | Theme default |
+| Role | Font | Size | Where it's set |
+| --- | --- | --- | --- |
+| Headings H1, H2 | **Anton** (custom font, weight 400) | Set per section | Global Styles → Typography → Elements |
+| Display text (prices, big numbers, tier and city names) | Anton | Set per block | Block settings |
+| Main menu | Anton | Theme default | Block settings: Navigation block in the header template part |
+| Headings H3–H6 | **Inter** | H3: `large` preset (18px on phones to 22px on desktop), weight 800, line height 1.3 | Global Styles → Typography → Elements |
+| Body text | **Inter** 400 | `medium` preset (16px on phones to 18px on desktop), line height 1.65 | Global Styles → Typography |
+| Small text (labels, eyebrows, meta, tags) | Inter | `small` preset (14px) | Block settings |
+| Buttons | Inter 500 | `small` preset (14px) | Global Styles → Blocks → Button |
+| Code | **JetBrains Mono** 400 | Theme default | Global Styles → Blocks → Code, Preformatted |
 
 Anton is a tall condensed display face. It's used in capitals for headings and short labels only, never for paragraphs.
+
+Inter and JetBrains Mono are installed in the Font Library from the Google Fonts collection and activated in Global Styles. The theme's own fonts (Manrope, Fira Code) are no longer used anywhere.
+
+Rules for text size:
+- Body text has no size of its own in block settings, so it always follows the Global Styles body size. Set a size on a paragraph only when it is meant to differ, such as an intro paragraph.
+- Nothing is smaller than 14px.
+- Sizes use the theme's presets (`small`, `medium`, `large`), so they can be changed in one place.
 
 ## The pattern artwork
 
@@ -57,12 +67,19 @@ These are the widths the CSS responds to. Core block breakpoints (600px, 782px) 
 
 | Width | What changes |
 | --- | --- |
-| ≤ 360px | Smallest phones: ticket quantity stacks, compact cards |
+| ≤ 360px | Smallest phones: ticket quantity stacks, compact cards, icon badges move above their label, buttons may wrap onto two lines |
 | ≤ 599px / 600px | Phone layout, header search spans the header |
 | ≤ 781px | Columns stack (WordPress core breakpoint) |
 | 600–1199px | Menu button instead of the full menu |
 | 782–1320px | Tighter header spacing so menu, search and ticket button fit |
 | ≥ 1200px | Full menu |
+
+Some components respond to their own width rather than the screen width, using container queries:
+
+| Component | When | What changes |
+| --- | --- | --- |
+| Cards with an icon badge | Card narrower than 250px | The badge moves above its label or title |
+| Latest news cards | Card narrower than 335px | The Uganda-shaped photo sits on top and the text follows below it, in ink on the page background. Wider cards keep the text inside the map outline |
 
 The site is checked down to **240px** wide.
 
@@ -72,9 +89,10 @@ Animations respect `prefers-reduced-motion`. Decorative motion (button shine, co
 
 ## Known exceptions
 
-- **`!important`:** three declarations remain, all on news cards with a photo. WordPress preset text colour classes use `!important` themselves, so they can only be overridden the same way.
+- **`!important`:** three declarations remain, all on news cards with a photo, and they only apply while the text sits on the photo (wide cards). WordPress preset text colour classes use `!important` themselves, so they can only be overridden the same way.
 - **Fonts in CSS:** fonts are set in Global Styles. The CSS only names a font where there is no Site Editor setting for it, and always through the Global Styles font variables, never a font name:
   - Anton on the CampTix price cell and on numbered travel steps.
-  - Manrope on three small labels that sit inside an Anton element and would otherwise inherit Anton: the ticket table labels on phones, the stop numbers on the About page and the table numbers on Contributor Day.
+  - Inter on small labels that sit inside an Anton element and would otherwise inherit Anton: the ticket table labels on phones and the stop numbers on the About page. Also on the + and × buttons of the organiser cards.
   - Everything else in plugin output (Jetpack forms, CampTix) uses `font-family: inherit`, so it follows the body font from Global Styles.
+- **Overlay on news photos:** the featured image block's 70% ink overlay keeps white text readable on the photo. When a news card stacks (narrow cards), the text is no longer on the photo, so the overlay is hidden there. The block setting itself is unchanged.
 - **Colours in CSS:** colours from the palette are written as palette variables (`var(--wp--preset--color--ink)` and so on), so changing the palette in Global Styles updates them too. Hex values that remain are shades that aren't in the palette, such as overlay tints.

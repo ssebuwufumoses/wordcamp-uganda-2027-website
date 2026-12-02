@@ -49,8 +49,9 @@ The remaining points are lost to files the platform loads on every WordCamp site
 | --- | --- | --- |
 | Render-blocking requests (~0.9 s) | Jetpack sharing and social-icon CSS, core block CSS | No: plugins and core are managed by WordCamp.org |
 | Reduce unused JavaScript (~140 KB) | WordCamp and Jetpack scripts | No |
-| Font display (~0.2 s) | The theme's built-in Manrope font file | No: theme files can't be edited |
 | Improve image delivery | Photos uploaded as JPEG | Yes: compress photos and upload WebP around 1600px wide |
+
+Earlier runs also flagged font display (~0.2 s) on the theme's built-in Manrope file. Since the switch to Inter, the site no longer downloads Manrope: on 2 December 2026 the home, Location and Call for Sponsors pages loaded only Anton and four Inter weights (400–700). The theme still declares Manrope in its `@font-face` rules, but browsers skip fonts no element uses. JetBrains Mono loads only on pages with code blocks. I haven't re-run PageSpeed since this change.
 
 Realistically, mobile tops out around 95–97 on this platform and desktop around 97–100.
 

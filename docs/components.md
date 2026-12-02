@@ -11,7 +11,7 @@ To find a component's CSS, search `custom.css` for its class name or its section
 | Header | `wcu-site-header`, `wcu-mainbar`, `wcu-brand`, `wcu-mainnav` | Sticky header with logo, menu, search and ticket button |
 | Ticket button | `wcu-header-cta`, `wcu-ticket-cta` | Ticket-stub button with side notches and perforation. Shine on hover/focus only |
 | Header search | `wcu-header-search` | Core Search block, button-only. When it opens, the menu steps aside and the bar takes its place, so it never pushes the ticket button. On phones the open bar spans the header |
-| Mobile menu | core Navigation overlay | White overlay. The current page is marked with an ink dot (yellow fails contrast on white) |
+| Menu current page | core Navigation | In the dropdowns and the mobile overlay, the current page is marked with an ink dot, centred on the text (yellow fails contrast on white) |
 | Pattern band | `wcu-pattern-edge` | Thin strip of the official pattern artwork under heroes and above the footer |
 | Page hero | `wcu-page-hero`, `wcu-crumbs` | Dark hero with breadcrumbs on inner pages. Uses the featured image when there is one |
 
@@ -23,8 +23,8 @@ To find a component's CSS, search `custom.css` for its class name or its section
 | The two days | `wcu-days-grid`, `wcu-day-card`, `wcu-stamp`, `wcu-stamp-photo` | Two postage-stamp cards with perforated edges and a postmark (decorative) |
 | Get involved | `wcu-way-mosaic`, `wcu-way`, `wcu-way-meta`, `wcu-way-link` | Photo mosaic. The whole card is the link |
 | Uniquely Uganda | `wcu-uniq`, `wcu-uniq-grid`, `wcu-uniq-tile`, `wcu-uniq-photo`, `wcu-uniq-link` | Travel tiles (visa, invitation letter, arrival, health, weather). Two per row on tablet, one on small phones |
-| Sponsor logos | `wcu-sponsor-logos` | Rows of three logos. Height is capped per logo so wide and tall marks look balanced. Greyscale, colour on hover |
-| Latest news | `wcu-news`, `wcu-news-card`, `wcu-news-photo` | Query Loop of the newest posts. Cards with a photo are cut to the outline of Uganda |
+| Sponsor logos | `wcu-sponsor-logos` | Rows of three logos. Height is capped per logo so wide and tall marks look balanced. Greyscale, colour on hover. The section has no button of its own: the sponsor call to action lives in Get involved |
+| Latest news | `wcu-news`, `wcu-news-card`, `wcu-news-photo` | Query Loop of the newest posts. Cards with a photo are cut to the outline of Uganda, with the text inside the outline. Narrow cards (under 335px, on phones and small grids) stack: the map-shaped photo on top, the text below. Same cards on the blog page and archives |
 
 ## Content pages
 
@@ -32,6 +32,13 @@ To find a component's CSS, search `custom.css` for its class name or its section
 | --- | --- | --- |
 | FAQ | `wcu-faq` | Core Details blocks styled as an accordion, with a jump list on the FAQ page |
 | Travel guides | (section "Travel guides") | Numbered steps, key-value lists, sticky side card |
+| Guide cards | `wcu-guides`, `wcu-guide`, `wcu-guide-num`, `wcu-guide-more` | Linked cards with an icon badge top left, the guide number top right, and a "Read guide" chip. The whole card is the link. Rows balance themselves: 2 or 4 cards make pairs, 3 or 6 make rows of three, 5 make three and two |
+| Tip cards | `wcu-tip` | Short tips with an icon badge beside the label |
+| Fact cards | `wcu-fact` | "Good to know" facts on Venue & Travel, with an icon badge beside the label |
+| Venue card | `wcu-venue-card` | Dark card with the venue name, address and a "Get directions" button to Google Maps |
+| Contributor Day teams | `wcu-team` | Table-shaped cards with an icon badge beside the team name |
+| Roles, topics, formats | `wcu-role`, `wcu-topic`, `wcu-format` | Contributor Day roles, volunteer areas, talk topics and talk formats, each with an icon badge |
+| Add-ons | `wcu-addon` | Sponsor add-ons with an icon badge beside the title |
 | Sponsorship packages | (section "Sponsorship packages v2", "Compare table") | Package cards with a ticket tear-line, add-on cards and a comparison table that scrolls sideways on phones |
 | Sponsors page | `wcu-sponsor-grid` | WordCamp Sponsors block shown as an open logo wall that matches the home page |
 | Organizers | `wcu-team-section`, `wcu-org-*` | Team grid. The + on each tile opens a centred profile card made with `details`/`summary` (no JavaScript), see below |
@@ -60,4 +67,23 @@ These carry the event's "travel" theme. All are decorative: they're hidden from 
 
 ## Icons
 
-Icons are [Lucide](https://lucide.dev/) SVGs (ISC licence), stored as CSS custom properties (`--wcu-icon-*`) and drawn with CSS `mask`, so they take the text colour.
+Icons are [Lucide](https://lucide.dev/) SVGs (ISC licence), stored as CSS custom properties (`--wcu-icon-*`) and drawn with CSS `mask`, so they take the colour set in CSS.
+
+### Icon badge
+
+Most cards show an icon in a round badge: a black circle with a yellow icon, or a yellow circle with a black icon on dark cards. One system serves every card type.
+
+To give a card an icon, add two classes in **Advanced → Additional CSS class(es)**:
+
+1. On the card (the Group block): `wcu-ic-<name>`, for example `wcu-ic-plane`.
+2. On the label or title the badge sits beside: `wcu-badge`. On a dark card, add `wcu-badge--dark` as well.
+
+Guide cards are the one exception to step 2: their number paragraph carries `wcu-guide-num`, which shows the badge on the left and the number on the right.
+
+To change an icon, change the `wcu-ic-<name>` class. The badge itself has no setting to change.
+
+Available names: `access`, `alert`, `award`, `book`, `briefcase`, `bug`, `bus`, `calendar`, `camera`, `car`, `cash`, `chat`, `clipboard`, `clock`, `code`, `coffee`, `compass`, `cpu`, `droplet`, `eye`, `filecheck`, `globe`, `grad`, `handshake`, `heart`, `help`, `key`, `laptop`, `lock`, `mail`, `megaphone`, `mic`, `news`, `palette`, `pen`, `phone`, `pin`, `plane`, `plug`, `pulse`, `shield`, `smile`, `stamp`, `star`, `target`, `ticket`, `trending`, `userplus`, `users`, `video`, `weather`, `zap`.
+
+### Why not the core Icon block
+
+WordPress 7.0 added a core Icon block, which would be the native way to do this. I didn't use it, because it only offers the 89 core WordPress icons, and many of the icons this site needs (plane, bus, coffee, microphone, graduation cap, code) aren't among them. Registering extra icons needs a plugin or theme code, which WordCamp.org doesn't allow (see [platform-limits.md](platform-limits.md)). If WordCamp.org adds a way to register custom icons, these same icons can move into Icon blocks.

@@ -26,5 +26,5 @@ The WordCamp Uganda 2027 organising team reviewed the site and suggested improve
 
 - The [WordPress community](https://wordpress.org/) and [WordCamp Central](https://central.wordcamp.org/) for the platform.
 - [Twenty Twenty-Five](https://wordpress.org/themes/twentytwentyfive/), the default WordPress theme the site is built on.
-- [Anton](https://fonts.google.com/specimen/Anton) by Vernon Adams and [Manrope](https://fonts.google.com/specimen/Manrope) by Mikhail Sharanda (SIL Open Font License).
+- [Anton](https://fonts.google.com/specimen/Anton) by Vernon Adams, [Inter](https://fonts.google.com/specimen/Inter) by Rasmus Andersson and [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) by JetBrains (SIL Open Font License).
 - [Lucide](https://lucide.dev/) icons (ISC licence).
