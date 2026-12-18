@@ -3646,6 +3646,19 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 	visibility: visible;
 }
 
+.wcu-story-share .comment-form-cookies-consent label {
+	position: relative;
+	visibility: hidden;
+}
+
+.wcu-story-share .comment-form-cookies-consent label::before {
+	content: "Save my name, email and profile link in this browser for next time.";
+	position: absolute;
+	top: 0;
+	left: 0;
+	visibility: visible;
+}
+
 .wcu-story-share .wcu-story-formcard ul.wp-block-list > li::marker {
 	color: var(--wp--preset--color--ink);
 }
