@@ -3276,7 +3276,7 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 
 .wcu-board .wp-block-comment-template {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+	grid-template-columns: repeat(3, minmax(0, 1fr));
 	gap: 20px;
 	margin: 0;
 	padding: 0;
@@ -3299,9 +3299,24 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 }
 
 .wcu-board .wp-block-comment-template > li:only-child {
+	grid-column: 1 / -1;
 	width: 100%;
 	max-width: 760px;
 	justify-self: center;
+}
+
+@media (max-width: 900px) {
+
+	.wcu-board .wp-block-comment-template {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 600px) {
+
+	.wcu-board .wp-block-comment-template {
+		grid-template-columns: minmax(0, 1fr);
+	}
 }
 
 .wcu-board .wp-block-comment-template > li:only-child .wcu-board-card {
