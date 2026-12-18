@@ -62,6 +62,10 @@
 <p class="has-text-color" style="color:var(--wp--preset--color--ink);line-height:1.6">Add your name and email. Your email is never shown. In <strong>Website</strong>, you can add your LinkedIn, X or website link (optional).</p>
 <!-- /wp:paragraph -->
 
+<!-- wp:paragraph {"style":{"color":{"text":"var:preset|color|ink"},"typography":{"lineHeight":"1.6"}}} -->
+<p class="has-text-color" style="color:var(--wp--preset--color--ink);line-height:1.6"><strong>Add your photo:</strong> put your photo on <a href="https://gravatar.com/" target="_blank" rel="noreferrer noopener">Gravatar.com</a> (free) using the same email you use here. Your photo will then show on your story card.</p>
+<!-- /wp:paragraph -->
+
 <!-- wp:post-comments-form {"className":"wcu-story-commentform"} /-->
 
 <!-- wp:paragraph {"style":{"color":{"text":"var:preset|color|muted-dark"},"spacing":{"margin":{"top":"18px"}}},"fontSize":"small"} -->
@@ -93,7 +97,11 @@
 <!-- wp:comment-content {"style":{"typography":{"fontSize":"1.02rem","lineHeight":"1.65"}}} /-->
 
 <!-- wp:group {"style":{"spacing":{"margin":{"top":"14px"},"blockGap":"8px"},"border":{"top":{"color":"var:preset|color|line-light","width":"1px"}}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
-<div class="wp-block-group" style="border-top-color:var(--wp--preset--color--line-light);border-top-width:1px;margin-top:14px"><!-- wp:comment-author-name {"linkTarget":"_blank","style":{"typography":{"fontWeight":"700"},"spacing":{"padding":{"top":"12px"}}}} /-->
+<div class="wp-block-group" style="border-top-color:var(--wp--preset--color--line-light);border-top-width:1px;margin-top:14px"><!-- wp:group {"className":"wcu-board-author","style":{"spacing":{"padding":{"top":"12px"},"blockGap":"10px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group wcu-board-author" style="padding-top:12px"><!-- wp:avatar {"size":44,"style":{"border":{"radius":"9999px"}}} /-->
+
+<!-- wp:comment-author-name {"linkTarget":"_blank","style":{"typography":{"fontWeight":"700"}}} /--></div>
+<!-- /wp:group -->
 
 <!-- wp:comment-date {"format":"M Y","isLink":false,"style":{"color":{"text":"var:preset|color|muted-dark"},"spacing":{"padding":{"top":"12px"}}},"fontSize":"small"} /--></div>
 <!-- /wp:group --></div>
