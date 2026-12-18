@@ -33,9 +33,15 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"metadata":{"name":"CampTix"},"className":"wcu-tix-body","style":{"spacing":{"padding":{"top":"clamp(18px, 4vw, 40px)","bottom":"clamp(18px, 4vw, 40px)","left":"clamp(18px, 4vw, 40px)","right":"clamp(18px, 4vw, 40px)"}}},"layout":{"type":"default"}} -->
-<div class="wp-block-group wcu-tix-body" style="padding-top:clamp(18px, 4vw, 40px);padding-right:clamp(18px, 4vw, 40px);padding-bottom:clamp(18px, 4vw, 40px);padding-left:clamp(18px, 4vw, 40px)"><!-- wp:shortcode -->
-[camptix]
-<!-- /wp:shortcode --></div>
+<div class="wp-block-group wcu-tix-body" style="padding-top:clamp(18px, 4vw, 40px);padding-right:clamp(18px, 4vw, 40px);padding-bottom:clamp(18px, 4vw, 40px);padding-left:clamp(18px, 4vw, 40px)"><!-- wp:paragraph -->
+<p>Tickets are sold on our ticket site, wcuganda.org.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"uganda-red","textColor":"paper"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-paper-color has-uganda-red-background-color has-text-color has-background wp-element-button" href="https://www.wcuganda.org/tickets/">Get your ticket →</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
@@ -44,24 +50,36 @@
 <p class="has-muted-dark-color has-text-color has-small-font-size" style="font-weight:700;letter-spacing:1.6px;text-transform:uppercase">Good to know</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"className":"wcu-faq","style":{"spacing":{"margin":{"top":"16px"}}},"layout":{"type":"default"}} -->
-<div class="wp-block-group wcu-faq" style="margin-top:16px"><!-- wp:details -->
-<details class="wp-block-details"><summary>Does one ticket cover both days?</summary><!-- wp:paragraph {"textColor":"muted-dark"} -->
+<!-- wp:group {"className":"wcu-faq","style":{"spacing":{"margin":{"top":"16px"},"blockGap":"0"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group wcu-faq" style="margin-top:16px"><!-- wp:group {"className":"wcu-qa","style":{"border":{"top":{"width":"1px","color":"var:preset|color|line-light"},"bottom":{"width":"1px","color":"var:preset|color|line-light"}},"spacing":{"padding":{"top":"18px","bottom":"18px"},"blockGap":"10px"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group wcu-qa" style="border-top-color:var(--wp--preset--color--line-light);border-top-width:1px;border-bottom-color:var(--wp--preset--color--line-light);border-bottom-width:1px;padding-top:18px;padding-bottom:18px"><!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"1.05rem","fontWeight":"800","lineHeight":"1.4"},"spacing":{"margin":{"top":"0","bottom":"0"}}},"textColor":"ink"} -->
+<h3 class="wp-block-heading has-ink-color has-text-color" style="margin-top:0;margin-bottom:0;font-size:1.05rem;font-weight:800;line-height:1.4">Does one ticket cover both days?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"textColor":"muted-dark"} -->
 <p class="has-muted-dark-color has-text-color">Yes, 12 and 13 March. It’s one admission, so partial refunds for single-day attendance aren’t available.</p>
-<!-- /wp:paragraph --></details>
-<!-- /wp:details -->
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
 
-<!-- wp:details -->
-<details class="wp-block-details"><summary>Can I transfer my ticket?</summary><!-- wp:paragraph {"textColor":"muted-dark"} -->
+<!-- wp:group {"className":"wcu-qa","style":{"border":{"bottom":{"width":"1px","color":"var:preset|color|line-light"}},"spacing":{"padding":{"top":"18px","bottom":"18px"},"blockGap":"10px"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group wcu-qa" style="border-bottom-color:var(--wp--preset--color--line-light);border-bottom-width:1px;padding-top:18px;padding-bottom:18px"><!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"1.05rem","fontWeight":"800","lineHeight":"1.4"},"spacing":{"margin":{"top":"0","bottom":"0"}}},"textColor":"ink"} -->
+<h3 class="wp-block-heading has-ink-color has-text-color" style="margin-top:0;margin-bottom:0;font-size:1.05rem;font-weight:800;line-height:1.4">Can I transfer my ticket?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"textColor":"muted-dark"} -->
 <p class="has-muted-dark-color has-text-color">Yes. Use the link in your confirmation email to change the attendee’s name and email.</p>
-<!-- /wp:paragraph --></details>
-<!-- /wp:details -->
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
 
-<!-- wp:details -->
-<details class="wp-block-details"><summary>Which currency will I pay in?</summary><!-- wp:paragraph {"textColor":"muted-dark"} -->
+<!-- wp:group {"className":"wcu-qa","style":{"border":{"bottom":{"width":"1px","color":"var:preset|color|line-light"}},"spacing":{"padding":{"top":"18px","bottom":"18px"},"blockGap":"10px"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group wcu-qa" style="border-bottom-color:var(--wp--preset--color--line-light);border-bottom-width:1px;padding-top:18px;padding-bottom:18px"><!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"1.05rem","fontWeight":"800","lineHeight":"1.4"},"spacing":{"margin":{"top":"0","bottom":"0"}}},"textColor":"ink"} -->
+<h3 class="wp-block-heading has-ink-color has-text-color" style="margin-top:0;margin-bottom:0;font-size:1.05rem;font-weight:800;line-height:1.4">Which currency will I pay in?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"textColor":"muted-dark"} -->
 <p class="has-muted-dark-color has-text-color">Tickets are charged in US dollars through PayPal or card (Stripe). Your bank converts the amount to your currency.</p>
-<!-- /wp:paragraph --></details>
-<!-- /wp:details --></div>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
