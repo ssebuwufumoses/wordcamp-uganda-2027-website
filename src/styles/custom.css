@@ -3506,6 +3506,68 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 	margin: 0;
 }
 
+/* Story board: profile header with a Uganda flag band behind the photo */
+.wcu-board-card:has(> .wcu-board-author) {
+	--wcu-band: 84px;
+	background-image: linear-gradient(to bottom, var(--wp--preset--color--ink) 0 calc(var(--wcu-band) - 10px), var(--wp--preset--color--accent) calc(var(--wcu-band) - 10px) calc(var(--wcu-band) - 5px), var(--wp--preset--color--uganda-red) calc(var(--wcu-band) - 5px) var(--wcu-band), transparent var(--wcu-band));
+}
+
+.wcu-board .wp-block-comment-template > li:only-child .wcu-board-card:has(> .wcu-board-author) {
+	--wcu-band: calc(clamp(28px, 4vw, 44px) + 60px);
+}
+
+.wcu-board-card:has(> .wcu-board-author) {
+	position: relative;
+}
+
+.wcu-board-card:has(> .wcu-board-author)::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	right: 0;
+	left: 0;
+	height: calc(var(--wcu-band) - 10px);
+	border-radius: 15px 15px 0 0;
+	background: var(--wp--preset--color--ink) url(https://uganda.wordcamp.org/2027/files/2026/11/wcug-pattern-band.png) repeat center top / auto 24px;
+	pointer-events: none;
+}
+
+.wcu-board-card > .wcu-board-author {
+	position: relative;
+}
+
+.wcu-board-author .wp-block-avatar__image {
+	box-shadow: 0 0 0 4px var(--wp--preset--color--white), 0 10px 24px rgb(10 11 13 / 25%);
+}
+
+.wcu-board-author .wp-block-comment-author-name {
+	margin-top: 6px;
+}
+
+.wcu-board-author .wp-block-comment-author-name a {
+	text-decoration-color: var(--wp--preset--color--uganda-red);
+	text-decoration-thickness: 2px;
+	text-underline-offset: 5px;
+}
+
+.wcu-board-author .wp-block-comment-date {
+	font-weight: 600;
+	letter-spacing: 1.5px;
+	text-transform: uppercase;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+
+	.wcu-board-card:has(> .wcu-board-author) {
+		transition: transform 0.2s ease, box-shadow 0.2s ease;
+	}
+
+	.wcu-board-card:has(> .wcu-board-author):hover {
+		transform: translateY(-4px);
+		box-shadow: 0 16px 36px rgb(10 11 13 / 12%);
+	}
+}
+
 .wcu-story-share .wcu-story-formcard ul.wp-block-list > li::marker {
 	color: var(--wp--preset--color--ink);
 }
