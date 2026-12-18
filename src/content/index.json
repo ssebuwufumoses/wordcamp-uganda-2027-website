@@ -201,6 +201,15 @@
     "file": "pages/visa-letter.html"
   },
   {
+    "id": 2827,
+    "type": "page",
+    "slug": "wordcamp-kampala-2017",
+    "title": "WordCamp Kampala 2017",
+    "template": "page-no-title",
+    "excerpt": "The story of WordCamp Kampala 2017, the first WordCamp in Uganda. Tap to answer, unlock fun badges and share your own story.",
+    "file": "pages/wordcamp-kampala-2017.html"
+  },
+  {
     "id": 919,
     "type": "post",
     "slug": "call-for-media-partners",
