@@ -3556,11 +3556,29 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 	text-transform: uppercase;
 }
 
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+.wcu-board-card:has(> .wcu-board-author) {
+	box-shadow: 0 2px 12px rgb(10 11 13 / 7%);
+}
+
+.wcu-board-card:has(> .wcu-board-author) a:focus-visible {
+	outline: 2px solid var(--wp--preset--color--ink);
+	outline-offset: 3px;
+	border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
 
 	.wcu-board-card:has(> .wcu-board-author) {
 		transition: transform 0.2s ease, box-shadow 0.2s ease;
 	}
+
+	.wcu-board-card:has(> .wcu-board-author):focus-within {
+		transform: translateY(-4px);
+		box-shadow: 0 16px 36px rgb(10 11 13 / 12%);
+	}
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
 
 	.wcu-board-card:has(> .wcu-board-author):hover {
 		transform: translateY(-4px);
