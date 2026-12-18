@@ -167,6 +167,15 @@
     "file": "pages/sponsors.html"
   },
   {
+    "id": 2655,
+    "type": "page",
+    "slug": "thank-you",
+    "title": "Thank you",
+    "template": "page-no-title",
+    "excerpt": "",
+    "file": "pages/thank-you.html"
+  },
+  {
     "id": 14,
     "type": "page",
     "slug": "tickets",
