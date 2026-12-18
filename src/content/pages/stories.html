@@ -89,22 +89,21 @@
 
 <!-- wp:comments {"className":"wcu-board","style":{"spacing":{"margin":{"top":"32px"}}}} -->
 <div class="wp-block-comments wcu-board" style="margin-top:32px"><!-- wp:comment-template -->
+
 <!-- wp:group {"className":"wcu-board-card","style":{"border":{"radius":"16px","width":"1px","color":"var:preset|color|line-light"},"spacing":{"padding":{"top":"24px","bottom":"22px","left":"24px","right":"24px"},"blockGap":"12px"}},"backgroundColor":"white","layout":{"type":"default"}} -->
-<div class="wp-block-group wcu-board-card has-border-color has-white-background-color has-background" style="border-color:var(--wp--preset--color--line-light);border-width:1px;border-radius:16px;padding-top:24px;padding-right:24px;padding-bottom:22px;padding-left:24px"><!-- wp:paragraph {"className":"wcu-board-quote","style":{"typography":{"fontSize":"3rem","lineHeight":"0.8"},"spacing":{"margin":{"bottom":"0"}}},"textColor":"uganda-red","fontFamily":"anton"} -->
+<div class="wp-block-group wcu-board-card has-border-color has-white-background-color has-background" style="border-color:var(--wp--preset--color--line-light);border-width:1px;border-radius:16px;padding-top:24px;padding-right:24px;padding-bottom:22px;padding-left:24px"><!-- wp:group {"className":"wcu-board-author","style":{"spacing":{"blockGap":"4px","margin":{"bottom":"8px"},"padding":{"bottom":"18px"}},"border":{"bottom":{"color":"var:preset|color|line-light","width":"1px"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
+<div class="wp-block-group wcu-board-author" style="border-bottom-color:var(--wp--preset--color--line-light);border-bottom-width:1px;margin-bottom:8px;padding-bottom:18px"><!-- wp:avatar {"size":120,"style":{"border":{"radius":"9999px","width":"5px","color":"var:preset|color|uganda-red"},"spacing":{"margin":{"bottom":"10px"}}}} /-->
+
+<!-- wp:comment-author-name {"textAlign":"center","linkTarget":"_blank","style":{"typography":{"fontSize":"1.5rem","textTransform":"uppercase","letterSpacing":"0.6px","lineHeight":"1.1"}},"fontFamily":"anton"} /-->
+
+<!-- wp:comment-date {"format":"M Y","isLink":false,"textAlign":"center","style":{"color":{"text":"var:preset|color|muted-dark"}},"fontSize":"small"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"wcu-board-quote","style":{"typography":{"fontSize":"3rem","lineHeight":"0.8"},"spacing":{"margin":{"bottom":"0"}}},"textColor":"uganda-red","fontFamily":"anton"} -->
 <p class="wcu-board-quote has-uganda-red-color has-text-color has-anton-font-family" style="margin-bottom:0;font-size:3rem;line-height:0.8">“</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:comment-content {"style":{"typography":{"fontSize":"1.02rem","lineHeight":"1.65"}}} /-->
-
-<!-- wp:group {"style":{"spacing":{"margin":{"top":"14px"},"blockGap":"8px"},"border":{"top":{"color":"var:preset|color|line-light","width":"1px"}}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
-<div class="wp-block-group" style="border-top-color:var(--wp--preset--color--line-light);border-top-width:1px;margin-top:14px"><!-- wp:group {"className":"wcu-board-author","style":{"spacing":{"padding":{"top":"12px"},"blockGap":"10px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
-<div class="wp-block-group wcu-board-author" style="padding-top:12px"><!-- wp:avatar {"size":44,"style":{"border":{"radius":"9999px"}}} /-->
-
-<!-- wp:comment-author-name {"linkTarget":"_blank","style":{"typography":{"fontWeight":"700"}}} /--></div>
-<!-- /wp:group -->
-
-<!-- wp:comment-date {"format":"M Y","isLink":false,"style":{"color":{"text":"var:preset|color|muted-dark"},"spacing":{"padding":{"top":"12px"}}},"fontSize":"small"} /--></div>
-<!-- /wp:group --></div>
+<!-- wp:comment-content {"style":{"typography":{"fontSize":"1.02rem","lineHeight":"1.65"}}} /--></div>
 <!-- /wp:group -->
 <!-- /wp:comment-template -->
 
