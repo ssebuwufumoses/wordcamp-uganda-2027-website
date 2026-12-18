@@ -3536,8 +3536,36 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 	position: relative;
 }
 
+/* Story photo: a ring in the Uganda flag colours, which turns on hover */
+@property --wcu-ring {
+	syntax: "<angle>";
+	inherits: false;
+	initial-value: 0deg;
+}
+
+.wcu-board-author .wp-block-avatar {
+	padding: 5px;
+	border-radius: 9999px;
+	background: conic-gradient(from var(--wcu-ring), var(--wp--preset--color--ink) 0deg 60deg, var(--wp--preset--color--accent) 60deg 120deg, var(--wp--preset--color--uganda-red) 120deg 180deg, var(--wp--preset--color--ink) 180deg 240deg, var(--wp--preset--color--accent) 240deg 300deg, var(--wp--preset--color--uganda-red) 300deg 360deg);
+	box-shadow: 0 10px 24px rgb(10 11 13 / 25%);
+}
+
 .wcu-board-author .wp-block-avatar__image {
-	box-shadow: 0 0 0 4px var(--wp--preset--color--white), 0 10px 24px rgb(10 11 13 / 25%);
+	display: block;
+}
+
+@keyframes wcu-ring-turn {
+
+	to {
+		--wcu-ring: 360deg;
+	}
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+
+	.wcu-board-card:hover .wcu-board-author .wp-block-avatar {
+		animation: wcu-ring-turn 4s linear infinite;
+	}
 }
 
 .wcu-board-author .wp-block-comment-author-name {
