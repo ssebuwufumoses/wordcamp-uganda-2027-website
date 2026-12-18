@@ -3659,6 +3659,69 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 	visibility: visible;
 }
 
+/* Stories ticket panel: tear line and notches between the main part and the stub */
+.wcu-story-ticket {
+	overflow: hidden;
+}
+
+.wcu-story-ticket > .wcu-ticket-main {
+	flex: 1 1 auto;
+}
+
+.wcu-story-ticket > .wcu-ticket-stub {
+	position: relative;
+	flex: 0 0 320px;
+	border-left: 2px dashed var(--wp--preset--color--ink);
+}
+
+.wcu-story-ticket > .wcu-ticket-stub .wp-block-button__link {
+	white-space: nowrap;
+}
+
+.wcu-story-ticket > .wcu-ticket-stub::before,
+.wcu-story-ticket > .wcu-ticket-stub::after {
+	content: "";
+	position: absolute;
+	left: -14px;
+	width: 26px;
+	height: 26px;
+	border: 1px solid var(--wp--preset--color--line-light);
+	border-radius: 50%;
+	background: var(--wp--preset--color--base);
+}
+
+.wcu-story-ticket > .wcu-ticket-stub::before {
+	top: -14px;
+}
+
+.wcu-story-ticket > .wcu-ticket-stub::after {
+	bottom: -14px;
+}
+
+@media (max-width: 700px) {
+
+	.wcu-story-ticket {
+		flex-direction: column;
+	}
+
+	.wcu-story-ticket > .wcu-ticket-stub {
+		flex: none;
+		border-top: 2px dashed var(--wp--preset--color--ink);
+		border-left: 0;
+	}
+
+	.wcu-story-ticket > .wcu-ticket-stub::before,
+	.wcu-story-ticket > .wcu-ticket-stub::after {
+		top: -14px;
+		bottom: auto;
+	}
+
+	.wcu-story-ticket > .wcu-ticket-stub::after {
+		right: -14px;
+		left: auto;
+	}
+}
+
 .wcu-story-share .wcu-story-formcard ul.wp-block-list > li::marker {
 	color: var(--wp--preset--color--ink);
 }
