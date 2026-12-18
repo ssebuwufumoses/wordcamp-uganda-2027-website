@@ -3648,10 +3648,6 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 	display: block;
 }
 
-.wcu-q-done .wp-block-social-links .wp-social-link a:hover {
-	opacity: .75;
-}
-
 .wcu-q-done .wp-block-social-links a:focus-visible {
 	outline: 3px solid var(--wp--preset--color--base);
 	outline-offset: 3px;
@@ -3853,10 +3849,6 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 	border-color: var(--wp--preset--color--wp-blue-line);
 }
 
-.wcu-q-done .wp-block-social-links.is-style-pill-shape .wp-social-link:hover {
-	background-color: var(--wp--preset--color--wp-blue-line);
-}
-
 .wcu-q-done .wcu-done-link a {
 	color: #dce6f2;
 }
@@ -3887,6 +3879,18 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 .wcu-share .wp-social-link a:focus-visible {
 	outline: 2px solid var(--wp--preset--color--white);
 	outline-offset: 3px;
+}
+
+/* Hover only on devices with a mouse, so a tapped share button does not stay faded on phones. */
+@media (hover: hover) {
+
+	.wcu-q-done .wp-block-social-links .wp-social-link a:hover {
+		opacity: .75;
+	}
+
+	.wcu-q-done .wp-block-social-links.is-style-pill-shape .wp-social-link:hover {
+		background-color: var(--wp--preset--color--wp-blue-line);
+	}
 }
 
 /**
