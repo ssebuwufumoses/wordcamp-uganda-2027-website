@@ -219,6 +219,15 @@
     "file": "pages/wordcamp-kampala-2017.html"
   },
   {
+    "id": 2919,
+    "type": "page",
+    "slug": "stories",
+    "title": "Community Stories",
+    "template": "page-no-title",
+    "excerpt": "Read and share WordPress stories from the community in Uganda: first websites, first clients and the people who helped along the way.",
+    "file": "pages/stories.html"
+  },
+  {
     "id": 919,
     "type": "post",
     "slug": "call-for-media-partners",
