@@ -73,6 +73,26 @@
             "slug": "white",
             "color": "#FFFFFF",
             "name": "White"
+          },
+          {
+            "slug": "wp-blue-deep",
+            "name": "WP Blue Deep",
+            "color": "#0B2545"
+          },
+          {
+            "slug": "wp-blue-surface",
+            "name": "WP Blue Surface",
+            "color": "#13396A"
+          },
+          {
+            "slug": "wp-blue-line",
+            "name": "WP Blue Line",
+            "color": "#2F5E92"
+          },
+          {
+            "slug": "wp-blue",
+            "name": "WordPress Blue",
+            "color": "#2271B1"
           }
         ]
       }
