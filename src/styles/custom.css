@@ -3660,6 +3660,34 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 	visibility: visible;
 }
 
+.wcu-story-share .form-submit {
+	position: relative;
+	width: fit-content;
+}
+
+.wcu-story-share .form-submit #submit,
+.wcu-story-share .form-submit #submit:hover,
+.wcu-story-share .form-submit #submit:focus {
+	min-width: 200px;
+	color: transparent;
+}
+
+.wcu-story-share .form-submit::after {
+	content: "Share my story";
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: var(--wp--preset--color--base);
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 0.6px;
+	text-transform: uppercase;
+	white-space: nowrap;
+	pointer-events: none;
+}
+
 .wcu-story-share .comment-form-cookies-consent label {
 	position: relative;
 	visibility: hidden;
