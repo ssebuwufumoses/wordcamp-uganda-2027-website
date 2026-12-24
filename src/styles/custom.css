@@ -3276,8 +3276,9 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 
 .wcu-board .wp-block-comment-template {
 	display: grid;
-	grid-template-columns: repeat(3, minmax(0, 1fr));
-	gap: 20px;
+	grid-template-columns: minmax(0, 760px);
+	justify-content: center;
+	gap: 32px;
 	margin: 0;
 	padding: 0;
 	list-style: none;
@@ -3298,32 +3299,11 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 	box-sizing: border-box;
 }
 
-.wcu-board .wp-block-comment-template > li:only-child {
-	grid-column: 1 / -1;
-	width: 100%;
-	max-width: 760px;
-	justify-self: center;
-}
-
-@media (max-width: 900px) {
-
-	.wcu-board .wp-block-comment-template {
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-	}
-}
-
-@media (max-width: 600px) {
-
-	.wcu-board .wp-block-comment-template {
-		grid-template-columns: minmax(0, 1fr);
-	}
-}
-
-.wcu-board .wp-block-comment-template > li:only-child .wcu-board-card {
+.wcu-board .wp-block-comment-template > li .wcu-board-card {
 	padding: clamp(28px, 4vw, 44px);
 }
 
-.wcu-board .wp-block-comment-template > li:only-child .wp-block-comment-content {
+.wcu-board .wp-block-comment-template > li .wp-block-comment-content {
 	font-size: 1.12rem;
 	line-height: 1.7;
 }
@@ -3512,7 +3492,7 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 	background-image: linear-gradient(to bottom, var(--wp--preset--color--ink) 0 calc(var(--wcu-band) - 10px), var(--wp--preset--color--accent) calc(var(--wcu-band) - 10px) calc(var(--wcu-band) - 5px), var(--wp--preset--color--uganda-red) calc(var(--wcu-band) - 5px) var(--wcu-band), transparent var(--wcu-band));
 }
 
-.wcu-board .wp-block-comment-template > li:only-child .wcu-board-card:has(> .wcu-board-author) {
+.wcu-board .wp-block-comment-template > li .wcu-board-card:has(> .wcu-board-author) {
 	--wcu-band: calc(clamp(28px, 4vw, 44px) + 60px);
 }
 
@@ -4350,62 +4330,90 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 }
 
 /**
- * Festive season: falling snow and bubbles. Remove after the holidays.
+ * Festive season: a gentle snowfall on each page that stops within 5 seconds. Remove after the holidays.
  */
 
 html::before,
 body::before {
 	content: "";
 	position: fixed;
-	left: -5vw;
-	right: -5vw;
-	top: 0;
-	height: 100vh;
+	left: -40px;
+	right: -40px;
 	z-index: 9999;
 	pointer-events: none;
-	opacity: 0;
 	background-repeat: repeat;
 }
 
+/* Far layer: smaller, slower flakes */
 html::before {
-	background-image: radial-gradient(circle at 1.6% 62.7%, rgba(222, 0, 0, .6) 0 3px, transparent 4px), radial-gradient(circle at 91.9% 83.0%, rgba(255, 255, 255, .9) 0 2px, transparent 3px), radial-gradient(circle at 93.4% 62.3%, rgba(60, 160, 90, .6) 0 2px, transparent 3px), radial-gradient(circle at 36.7% 7.8%, rgba(222, 0, 0, .6) 0 2px, transparent 3px), radial-gradient(circle at 42.0% 60.4%, rgba(255, 255, 255, .9) 0 2px, transparent 3px), radial-gradient(circle at 24.4% 8.8%, rgba(60, 160, 90, .6) 0 3px, transparent 4px), radial-gradient(circle at 18.0% 8.5%, rgba(255, 255, 255, .9) 0 2px, transparent 3px), radial-gradient(circle at 23.1% 31.3%, rgba(60, 160, 90, .6) 0 2px, transparent 3px), radial-gradient(circle at 99.2% 21.1%, rgba(255, 255, 255, .65) 0 2px, transparent 3px), radial-gradient(circle at 35.8% 24.4%, rgba(252, 221, 0, .75) 0 3px, transparent 4px), radial-gradient(circle at 74.8% 62.9%, rgba(255, 255, 255, .9) 0 3px, transparent 4px), radial-gradient(circle at 62.8% 33.4%, rgba(255, 255, 255, .65) 0 2px, transparent 3px), radial-gradient(circle at 78.3% 60.6%, rgba(255, 255, 255, .9) 0 3px, transparent 4px), radial-gradient(circle at 96.9% 23.6%, rgba(252, 221, 0, .75) 0 2px, transparent 3px), radial-gradient(circle at 17.1% 54.9%, rgba(222, 0, 0, .6) 0 3px, transparent 4px), radial-gradient(circle at 73.2% 66.8%, rgba(222, 0, 0, .6) 0 3px, transparent 4px);
-	background-size: 1400px 1300px;
-	animation: wcuSnowFall 4.6s linear .2s 1 both;
+	top: -600px;
+	height: calc(100vh + 600px);
+	background-image: radial-gradient(circle at 65px 278px, rgb(200 205 212 / 68%) 0 0.6px, transparent 1.5px), radial-gradient(circle at 244px 543px, rgb(200 205 212 / 62%) 0 0.7px, transparent 1.6px), radial-gradient(circle at 357px 166px, rgb(200 205 212 / 57%) 0 1.1px, transparent 2.0px), radial-gradient(circle at 396px 181px, rgb(200 205 212 / 85%) 0 0.8px, transparent 1.7px), radial-gradient(circle at 562px 514px, rgb(200 205 212 / 64%) 0 0.9px, transparent 1.8px), radial-gradient(circle at 440px 203px, rgb(200 205 212 / 64%) 0 0.8px, transparent 1.7px), radial-gradient(circle at 272px 98px, rgb(200 205 212 / 70%) 0 1.2px, transparent 2.1px), radial-gradient(circle at 442px 189px, rgb(200 205 212 / 86%) 0 1.2px, transparent 2.1px), radial-gradient(circle at 529px 516px, rgb(200 205 212 / 74%) 0 0.6px, transparent 1.5px), radial-gradient(circle at 315px 164px, rgb(200 205 212 / 72%) 0 1.3px, transparent 2.2px), radial-gradient(circle at 341px 456px, rgb(200 205 212 / 57%) 0 0.8px, transparent 1.7px), radial-gradient(circle at 482px 367px, rgb(200 205 212 / 75%) 0 1.1px, transparent 2.0px), radial-gradient(circle at 41px 138px, rgb(200 205 212 / 67%) 0 0.6px, transparent 1.5px), radial-gradient(circle at 378px 304px, rgb(200 205 212 / 56%) 0 0.7px, transparent 1.6px), radial-gradient(circle at 376px 366px, rgb(200 205 212 / 56%) 0 0.8px, transparent 1.7px), radial-gradient(circle at 17px 377px, rgb(200 205 212 / 76%) 0 1.0px, transparent 1.9px), radial-gradient(circle at 301px 493px, rgb(200 205 212 / 88%) 0 0.9px, transparent 1.8px), radial-gradient(circle at 228px 111px, rgb(200 205 212 / 65%) 0 0.9px, transparent 1.8px), radial-gradient(circle at 15px 420px, rgb(200 205 212 / 81%) 0 0.8px, transparent 1.7px), radial-gradient(circle at 353px 92px, rgb(200 205 212 / 81%) 0 0.9px, transparent 1.8px), radial-gradient(circle at 139px 471px, rgb(200 205 212 / 72%) 0 0.8px, transparent 1.7px), radial-gradient(circle at 401px 266px, rgb(200 205 212 / 94%) 0 1.3px, transparent 2.2px);
+	background-size: 600px 600px;
+	animation: wcuSnowFallFar 12s linear 1, wcuSnowSway 7s ease-in-out 1, wcuSnowFade 4.8s ease-in-out 1 forwards;
 }
 
+/* Near layer: larger, faster flakes */
 body::before {
-	background-image: radial-gradient(circle at 92.4% 29.1%, rgba(60, 160, 90, .6) 0 4px, transparent 5px), radial-gradient(circle at 11.8% 48.9%, rgba(252, 221, 0, .75) 0 5px, transparent 6px), radial-gradient(circle at 64.5% 30.8%, rgba(255, 255, 255, .9) 0 5px, transparent 6px), radial-gradient(circle at 36.6% 52.0%, rgba(255, 255, 255, .65) 0 4px, transparent 5px), radial-gradient(circle at 98.6% 11.6%, rgba(255, 255, 255, .9) 0 3px, transparent 4px), radial-gradient(circle at 93.7% 8.5%, rgba(255, 255, 255, .9) 0 4px, transparent 5px), radial-gradient(circle at 90.1% 13.6%, rgba(60, 160, 90, .6) 0 4px, transparent 5px), radial-gradient(circle at 50.8% 40.6%, rgba(222, 0, 0, .6) 0 3px, transparent 4px), radial-gradient(circle at 28.8% 74.2%, rgba(255, 255, 255, .9) 0 5px, transparent 6px), radial-gradient(circle at 11.5% 46.9%, rgba(255, 255, 255, .9) 0 3px, transparent 4px), radial-gradient(circle at 59.0% 74.4%, rgba(60, 160, 90, .6) 0 4px, transparent 5px), radial-gradient(circle at 33.0% 41.9%, rgba(222, 0, 0, .6) 0 4px, transparent 5px), radial-gradient(circle at 14.1% 52.5%, rgba(222, 0, 0, .6) 0 4px, transparent 5px), radial-gradient(circle at 84.9% 24.7%, rgba(255, 255, 255, .9) 0 4px, transparent 5px);
-	background-size: 1700px 1600px;
-	animation: wcuSnowFall 4.1s linear .4s 1 both;
+	top: -900px;
+	height: calc(100vh + 900px);
+	background-image: radial-gradient(circle at 639px 385px, rgb(200 205 212 / 65%) 0 1.9px, transparent 2.8px), radial-gradient(circle at 516px 370px, rgb(200 205 212 / 90%) 0 1.7px, transparent 2.6px), radial-gradient(circle at 668px 418px, rgb(200 205 212 / 88%) 0 1.7px, transparent 2.6px), radial-gradient(circle at 774px 136px, rgb(200 205 212 / 63%) 0 1.6px, transparent 2.5px), radial-gradient(circle at 322px 525px, rgb(200 205 212 / 65%) 0 1.6px, transparent 2.5px), radial-gradient(circle at 263px 243px, rgb(200 205 212 / 59%) 0 1.8px, transparent 2.7px), radial-gradient(circle at 227px 78px, rgb(200 205 212 / 85%) 0 1.5px, transparent 2.4px), radial-gradient(circle at 125px 362px, rgb(200 205 212 / 67%) 0 1.6px, transparent 2.5px), radial-gradient(circle at 785px 478px, rgb(200 205 212 / 57%) 0 1.1px, transparent 2.0px), radial-gradient(circle at 866px 226px, rgb(200 205 212 / 63%) 0 1.1px, transparent 2.0px), radial-gradient(circle at 347px 507px, rgb(200 205 212 / 61%) 0 1.7px, transparent 2.6px), radial-gradient(circle at 554px 590px, rgb(200 205 212 / 89%) 0 2.0px, transparent 2.9px), radial-gradient(circle at 342px 777px, rgb(200 205 212 / 62%) 0 1.7px, transparent 2.6px), radial-gradient(circle at 515px 837px, rgb(200 205 212 / 63%) 0 1.5px, transparent 2.4px), radial-gradient(circle at 688px 85px, rgb(200 205 212 / 83%) 0 1.5px, transparent 2.4px), radial-gradient(circle at 65px 173px, rgb(200 205 212 / 78%) 0 1.2px, transparent 2.1px), radial-gradient(circle at 705px 468px, rgb(200 205 212 / 71%) 0 1.5px, transparent 2.4px), radial-gradient(circle at 842px 452px, rgb(200 205 212 / 56%) 0 1.5px, transparent 2.4px), radial-gradient(circle at 741px 844px, rgb(200 205 212 / 74%) 0 1.2px, transparent 2.1px), radial-gradient(circle at 583px 84px, rgb(200 205 212 / 78%) 0 1.7px, transparent 2.6px), radial-gradient(circle at 266px 466px, rgb(200 205 212 / 94%) 0 1.1px, transparent 2.0px), radial-gradient(circle at 510px 415px, rgb(200 205 212 / 62%) 0 1.0px, transparent 1.9px), radial-gradient(circle at 656px 511px, rgb(200 205 212 / 91%) 0 1.4px, transparent 2.3px), radial-gradient(circle at 45px 174px, rgb(200 205 212 / 61%) 0 1.4px, transparent 2.3px), radial-gradient(circle at 524px 238px, rgb(200 205 212 / 72%) 0 1.3px, transparent 2.2px), radial-gradient(circle at 772px 545px, rgb(200 205 212 / 81%) 0 1.3px, transparent 2.2px), radial-gradient(circle at 265px 147px, rgb(200 205 212 / 80%) 0 1.9px, transparent 2.8px), radial-gradient(circle at 807px 52px, rgb(200 205 212 / 62%) 0 1.9px, transparent 2.8px), radial-gradient(circle at 576px 723px, rgb(200 205 212 / 81%) 0 1.5px, transparent 2.4px), radial-gradient(circle at 476px 681px, rgb(200 205 212 / 62%) 0 1.3px, transparent 2.2px);
+	background-size: 900px 900px;
+	animation: wcuSnowFallNear 14s linear 1, wcuSnowSway 9s ease-in-out 1 reverse, wcuSnowFade 4.8s ease-in-out 1 forwards;
 }
 
+@keyframes wcuSnowFallFar {
 
-@keyframes wcuSnowFall {
-
-	0% {
-		transform: translate(0,-100%);
-		opacity: 0;
+	from {
+		transform: translate3d(0, 0, 0);
 	}
 
-	12% {
+	to {
+		transform: translate3d(0, 600px, 0);
+	}
+}
+
+@keyframes wcuSnowFallNear {
+
+	from {
+		transform: translate3d(0, 0, 0);
+	}
+
+	to {
+		transform: translate3d(0, 900px, 0);
+	}
+}
+
+@keyframes wcuSnowSway {
+
+	from {
+		translate: -14px 0;
+	}
+
+	to {
+		translate: 14px 0;
+	}
+}
+
+/* Snow stops within 5 seconds (WCAG 2.2.2 Pause, Stop, Hide) */
+@keyframes wcuSnowFade {
+
+	0% {
+		opacity: 0;
+		visibility: visible;
+	}
+
+	15% {
 		opacity: 1;
 	}
 
-	35% {
-		transform: translate(1.5vw,-30%);
-	}
-
-	60% {
-		transform: translate(-1.5vw,20%);
-	}
-
-	78% {
+	70% {
 		opacity: 1;
 	}
 
 	100% {
-		transform: translate(1vw,100%);
 		opacity: 0;
+		visibility: hidden;
 	}
 }
 
@@ -4479,19 +4487,7 @@ body::before {
 html::before,
 body::before {
 	backface-visibility: hidden;
-	will-change: transform, opacity;
-}
-
-@media (max-width: 781px) {
-
-
-	html::before {
-		background-size: 700px 900px;
-	}
-
-	body::before {
-		background-size: 900px 1100px;
-	}
+	will-change: transform;
 }
 
 /**
