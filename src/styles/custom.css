@@ -2714,33 +2714,6 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 	text-align: right;
 }
 
-.wcu-hero-has-slides::after {
-	content: "";
-	position: absolute;
-	top: 18px;
-	left: 6vw;
-	right: 6vw;
-	height: 3px;
-	z-index: 3;
-	pointer-events: none;
-	border-radius: 2px;
-	background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .95) 0 calc(25% - 6px), transparent calc(25% - 6px) 25%);
-	animation: wcuMemBar 24s linear infinite both;
-}
-
-.wcu-hero-has-slides::before {
-	content: "";
-	position: absolute;
-	top: 18px;
-	left: 6vw;
-	right: 6vw;
-	height: 3px;
-	z-index: 3;
-	pointer-events: none;
-	border-radius: 2px;
-	background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .35) 0 calc(25% - 6px), transparent calc(25% - 6px) 25%);
-}
-
 @keyframes wcuHeroSlide {
 
 	0% {
@@ -3097,28 +3070,6 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 	pointer-events: none;
 }
 
-.wcu-mem-gallery::before,
-.wcu-mem-gallery::after {
-	content: "";
-	position: absolute;
-	top: 14px;
-	left: 20px;
-	right: 20px;
-	height: 4px;
-	z-index: 6;
-	pointer-events: none;
-	border-radius: 2px;
-}
-
-.wcu-mem-gallery::before {
-	background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .4) 0 calc(14.285714285714286% - 6px), transparent calc(14.285714285714286% - 6px) 14.285714285714286%);
-}
-
-.wcu-mem-gallery::after {
-	background: repeating-linear-gradient(90deg, #fff 0 calc(14.285714285714286% - 6px), transparent calc(14.285714285714286% - 6px) 14.285714285714286%);
-	animation: wcuMemBar 28s linear infinite both;
-}
-
 @keyframes wcuMemSlide {
 
 	0% {
@@ -3203,8 +3154,7 @@ body:has(.wcu-org-pop[open]){overflow:hidden}
 }
 
 .wcu-mem:has(.wcu-mem-pause[open]) .wcu-mem-gallery.wp-block-gallery.has-nested-images figure.wp-block-image:not(#wcu),
-.wcu-mem:has(.wcu-mem-pause[open]) .wcu-mem-gallery.wp-block-gallery.has-nested-images figure.wp-block-image:not(#wcu) img,
-.wcu-mem:has(.wcu-mem-pause[open]) .wcu-mem-gallery::after {
+.wcu-mem:has(.wcu-mem-pause[open]) .wcu-mem-gallery.wp-block-gallery.has-nested-images figure.wp-block-image:not(#wcu) img {
 	animation-play-state: paused;
 }
 
@@ -4442,8 +4392,7 @@ body::before {
 	}
 
 	.wcu-mem .wcu-mem-gallery.wp-block-gallery.has-nested-images figure.wp-block-image:not(#wcu),
-	.wcu-mem .wcu-mem-gallery.wp-block-gallery.has-nested-images figure.wp-block-image:not(#wcu) img,
-	.wcu-mem .wcu-mem-gallery::after {
+	.wcu-mem .wcu-mem-gallery.wp-block-gallery.has-nested-images figure.wp-block-image:not(#wcu) img {
 		animation: none;
 	}
 
@@ -4452,15 +4401,12 @@ body::before {
 		z-index: 3;
 	}
 
-	.wcu-mem .wcu-mem-gallery::before,
-	.wcu-mem .wcu-mem-gallery::after,
 	.wcu-mem .wcu-mem-pause {
 		display: none;
 	}
 
 	.wcu-hero-has-slides .wcu-hero-slides.wp-block-gallery.has-nested-images figure.wp-block-image:not(#wcu),
-	.wcu-hero-has-slides .wcu-hero-slides.wp-block-gallery.has-nested-images figure.wp-block-image:not(#wcu) img,
-	.wcu-hero-has-slides::after {
+	.wcu-hero-has-slides .wcu-hero-slides.wp-block-gallery.has-nested-images figure.wp-block-image:not(#wcu) img {
 		animation: none;
 	}
 
@@ -4469,8 +4415,6 @@ body::before {
 		z-index: 3;
 	}
 
-	.wcu-hero-has-slides::before,
-	.wcu-hero-has-slides::after,
 	.wcu-hero-has-slides .wcu-hero-pause {
 		display: none;
 	}
@@ -4494,13 +4438,3 @@ body::before {
  * Shared animations.
  */
 
-@keyframes wcuMemBar {
-
-	0% {
-		clip-path: inset(0 100% 0 0);
-	}
-
-	100% {
-		clip-path: inset(0 0 0 0);
-	}
-}
